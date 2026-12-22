@@ -112,6 +112,25 @@ footer{margin-top:auto;border-top:1px solid #e2e5e7;background:#f5f6f7;font-size
 }
 
 
+/* Publication groups */
+.pubGroup+.pubGroup{margin-top:1.6rem}
+.pubGroup>h3{font-size:1.125rem;margin:0 0 .75rem;font-weight:700}
+.pubYear{font-size:1rem;font-weight:700;margin:.85rem 0 .35rem}
+main .pubItems{padding-left:1.35rem;list-style:disc}
+main .pubEntry{padding-left:.15rem;font-size:1rem;line-height:1.52}
+main .pubEntry+.pubEntry{margin-top:1.05rem}
+.pubTitle{font-size:1rem;font-weight:700;margin:0 0 .18rem;line-height:1.48}
+.pubTitle a{color:inherit;text-decoration:none}
+.pubTitle a:hover{color:var(--accent);text-decoration:underline}
+.pubAuthors,.pubVenue,.pubLinks,.pubSummary{margin:.1rem 0}
+.pubVenue{font-style:italic}
+.pubLinks a,.pubLinks button{color:var(--accent);text-decoration:none}
+.pubLinks a:hover,.pubLinks button:hover{text-decoration:underline}
+.pubLinks{display:flex;gap:.5rem;flex-wrap:wrap}
+.pubSummary{white-space:pre-line;color:var(--muted);font-size:.9rem}
+.pubFigure{max-width:14rem;margin:.5rem 0 0}
+.pubFigure img{border:1px solid var(--line);border-radius:3px;max-height:10rem;object-fit:contain}
+
 </style>
 </head>
 <body>
@@ -141,11 +160,12 @@ footer{margin-top:auto;border-top:1px solid #e2e5e7;background:#f5f6f7;font-size
 </section>
 
 <section id="publications"><h2>Publications</h2>
-<div class="paperList"><article class="publication"><div class="citation">
-<h3>Distributed Cooperative Defense against DDoS Attacks in Edge-Cloud Computing Networks: A Game-Theoretic Approach</h3>
-<p class="venue"><strong>IEEE Transactions on Networking</strong> </p>
-<p class="authors"><strong>Yifei Wu</strong>, Fan Yang, Qian Ma, Guocheng Liao, Xu Chen</p>
-</div></article></div>
+<div class="pubGroup"><h3>Journals</h3>
+<ul class="pubItems"><li class="pubEntry">
+<p class="pubTitle">[ToN] Distributed Cooperative Defense against DDoS Attacks in Edge-Cloud Computing Networks: A Game-Theoretic Approach</p>
+<p class="pubAuthors"><strong>Yifei Wu</strong>, Fan Yang, Qian Ma, Guocheng Liao, Xu Chen</p>
+<p class="pubVenue">IEEE Transactions on Networking</p>
+</li></ul></div>
 </section>
 
 
